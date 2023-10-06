@@ -52,3 +52,6 @@ git clone https://github.com/GeekCafe-XYZ/nixos-86box
 ## Flatpak Account
 21. Select user win98 and enter the password `win98`
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/f78eb608-1f07-47cb-93bb-e3e386f73867)
+
+**the system will restart in one minute.**
+This is were the installation script has a issue that I will fix. To make the installation as easy as possible the script should create a few directories in the win98 user home folder. Making it easier for you to organize content. It will also install the 86box software and auto launch it upon login.
