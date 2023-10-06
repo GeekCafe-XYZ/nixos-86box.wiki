@@ -4,6 +4,7 @@
 2. Burn NixOS to a CD/DVD or USB Drive
 ## Prepare your system for installation
 3. Prepare your second computer for installation
+
 :warning: This will wipe all the data off your old computer if done incorrectly so take caution. If your only want this old computer to be used for retro systems then your good to go. If not then follow nixos installation videos called duel booting.
 4. Launch your installation media in the old computer
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/eec3b476-d2f9-47d7-b22f-08d8aea0a588)
