@@ -47,3 +47,8 @@ git clone https://github.com/GeekCafe-XYZ/nixos-86box
 ```
 ./install.sh
 ```
+20. Enter your password to start the installation
+![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/7972aed2-2fb9-4116-a6a6-7a4b1bb9446b)
+## Flatpak Account
+21. Select user win98 and enter the password `win98`
+![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/f78eb608-1f07-47cb-93bb-e3e386f73867)
