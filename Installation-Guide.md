@@ -1,0 +1,21 @@
+# Extremely Details guide
+1. Download NixOS 
+2. Burn NixOS to a CD/DVD or USB Drive
+3. Prepare your second computer for installation
+:warning: This will wipe all the data off your old computer if done incorrectly so take caution. If your only want this old computer to be used for retro systems then your good to go. If not then follow nixos installation videos called duel booting.
+4. Launch your installation media in the old computer
+![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/eec3b476-d2f9-47d7-b22f-08d8aea0a588)
+5. Choose your location
+![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/54383ed2-8e28-438b-96b1-079c88ca1039)
+6. Set up your keyboard
+![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/f1c3cecc-4c8d-4861-9c2e-76399f0ecebb)
+7. Set up your main account.
+![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/f29de125-73bc-413a-979c-10dc045d486f)
+8. Setup your Desktop Environment as **Xfce**
+![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/22b6d40e-1951-483c-9b58-c2f93e12d80d)
+9. Allow unfree software
+![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/44597b1f-17e7-4ab7-94dd-158826c43b48)
+10. Erase disk - This is up to you though. You can partition it all you like but we have not tested it.
+![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/da229f2d-4bfa-458f-84c9-22175a2c1449)
+11. Confirm installation
+![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/b2922d4b-32b9-44fe-9395-722dbdfe41ac)
