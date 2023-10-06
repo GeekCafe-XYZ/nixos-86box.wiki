@@ -31,6 +31,7 @@
 14. Select your username and type in your password you setup during installation.
 15. Once one the desktop open the terminal.
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/e0bc9b6d-4934-43b9-8e85-152bda81213c)
+## Setup Git to download NixOS-86Box
 16. Type nix-shell -p git
 This will allow you to download the github files
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/20d8c42d-156d-42a8-acd8-78224d82c17f)
@@ -39,4 +40,10 @@ This will allow you to download the github files
 git clone https://github.com/GeekCafe-XYZ/nixos-86box
 ```
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/430f5d34-c9e5-4ec4-9a6e-0a5b9c76fc85)
-
+## Start Setup
+18. CD into nixos-86box (enter the folder) 
+![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/99c83a44-b1fd-46ee-9130-f6060d758f15)
+19. Type install.sh to start the installation setup for NixOS-86box 
+```
+./install.sh
+```
