@@ -19,3 +19,5 @@
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/da229f2d-4bfa-458f-84c9-22175a2c1449)
 11. Confirm installation
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/b2922d4b-32b9-44fe-9395-722dbdfe41ac)
+12. Installation will begin. Take note that 46% take anywhere from 5 - 30 minutes to complete.
+![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/f498e550-91d2-4c19-a660-d04787f688fd)
