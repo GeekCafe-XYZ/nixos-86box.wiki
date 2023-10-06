@@ -27,4 +27,4 @@
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/f498e550-91d2-4c19-a660-d04787f688fd)
 13. Reboot your system once the installation has completed. Remember to remove your installation media before the system posts
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/dda827ee-6c0f-4582-9418-18473366fe08)
-
+## Log into NixOS
