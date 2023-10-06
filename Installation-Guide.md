@@ -41,7 +41,10 @@ git clone https://github.com/GeekCafe-XYZ/nixos-86box
 ```
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/430f5d34-c9e5-4ec4-9a6e-0a5b9c76fc85)
 ## Start Setup
-18. CD into nixos-86box (enter the folder) 
+18. CD into nixos-86box (enter the folder)
+```
+cd nixos-86box
+```
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/99c83a44-b1fd-46ee-9130-f6060d758f15)
 19. Type install.sh to start the installation setup for NixOS-86box 
 ```
