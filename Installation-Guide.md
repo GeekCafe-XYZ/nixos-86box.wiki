@@ -33,6 +33,9 @@
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/e0bc9b6d-4934-43b9-8e85-152bda81213c)
 ## Setup Git to download NixOS-86Box
 16. Type nix-shell -p git
+```
+nix-shell -p git
+```
 This will allow you to download the github files
 ![image](https://github.com/GeekCafe-XYZ/nixos-86box/assets/61923195/20d8c42d-156d-42a8-acd8-78224d82c17f)
 17. Download the git files by typing
