@@ -1,3 +1,6 @@
+# ISO Install Guide
+Coming soon
+
 # Extremely Details guide
 ## Obtaining NixOS
 1. Download NixOS 
