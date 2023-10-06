@@ -1,6 +1,8 @@
 # Extremely Details guide
+## Obtaining NixOS
 1. Download NixOS 
 2. Burn NixOS to a CD/DVD or USB Drive
+## Prepare your system for installation
 3. Prepare your second computer for installation
 :warning: This will wipe all the data off your old computer if done incorrectly so take caution. If your only want this old computer to be used for retro systems then your good to go. If not then follow nixos installation videos called duel booting.
 4. Launch your installation media in the old computer
